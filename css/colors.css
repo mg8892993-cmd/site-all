@@ -1,0 +1,75 @@
+body{
+    text-align: center;
+ 
+   
+}
+table{
+    border: solid black 2px;
+width: 100%;
+}
+td{
+     border: solid black 2px;
+     height: 100px;
+}
+.color{
+    background-color: rgb(200, 255, 0);
+    font-size: 50px;
+}
+.kiber-rus_color{
+    background-color: #00151f;
+    font-size: 50px;
+    color: #fff7f7;
+}
+.photoshop{
+    background-color:#e02900;
+}
+.displayblock{
+    display: block;
+    background-color: aqua;
+    font-size: 50px;
+    color: black;
+}
+.displaynone{
+    display: none;
+    background-color: aqua;
+    font-size: 50px;
+    color: black;
+}
+.opacity1 {
+    opacity: 1;
+    background-color: #04ff00;
+    font-size: 2em;
+    color: rgb(0, 0, 0);
+}
+.opacity0 {
+    opacity: 0;
+    background-color: #04ff00;
+    font-size: 2em;
+    color: rgb(0, 0, 0);
+}
+.opacity05 {
+    opacity: 0.5;
+    background-color: #04ff00;
+    font-size: 2em;
+    color: rgb(0, 0, 0);
+}
+.opacity02 {
+    opacity: 0.2;
+    background-color:  #04ff00;
+    font-size: 2em;
+    color: rgb(0, 0, 0);
+}
+.rgba{
+        background-color:rgba(153, 205, 50 , 0.2);
+    font-size: 2em;
+    color: rgb(0, 0, 0);
+
+}
+.gradient{
+    background: linear-gradient(180deg, red, #0400fd  );
+    font-size: 2em;
+}
+.radialgradient{
+background: radial-gradient( red, #0400fd );
+font-size: 2em;
+}

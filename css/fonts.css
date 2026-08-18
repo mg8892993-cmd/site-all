@@ -1,0 +1,48 @@
+@font-face {
+    font-family: 'Terminator Cyr';
+    src: url('../fonts/terminatorcyr_semi_expandedbold.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double+Ink:wght@100..900&display=swap');
+.size1 {
+    font-size: 1em;
+    color: brown;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.size2 {
+    font-size: 2em;
+    color: rgb(241, 4, 4);
+    font-weight: 900;
+    font-style: italic;
+}
+
+.size3 {
+    font-size: 3em;
+    color: rgb(241, 174, 4);
+    font-weight: 900;
+    font-style: italic;
+}
+
+.fontFamily {
+    font-size: 4em;
+     font-family: "Bitcount Prop Double Ink", system-ui;
+    }
+.fontFamilyfolder{
+    font-size:3em;
+    font-family:"Flavors", cursive; 
+    src: url(../fonts/Flavors-Regular.ttf);
+}
+.HELLOTERMINATO{
+    font-size:5em;
+    font-family:"Terminator Cyr";
+    src: url(../fonts/terminatorcyr_semi_expandedbold\ \(3\).ttf);
+    
+}
+body{
+    text-align: center;
+}
+    

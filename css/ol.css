@@ -1,0 +1,23 @@
+ul,ol {
+    width: 20dvw;
+}
+.even{
+    background-color: rgb(133, 255, 251);
+}
+.odd{
+    background-color: #94b6ff;
+}
+li:nth-child(even){
+    background-color: rgb(133, 255, 251);
+}
+ 
+ li:nth-child(odd){
+    background-color: #94b6ff;
+ }
+ li:nth-child(4){
+    background-color: rgb(60, 255, 164);
+ }
+li:nth-child(3)
+{
+    background-color: rgb(255, 64, 64);
+}
